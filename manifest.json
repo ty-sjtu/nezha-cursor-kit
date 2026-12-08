@@ -1,0 +1,210 @@
+{
+  "format": "Windows ANI",
+  "time_unit": "1/60 s",
+  "roles": [
+    {
+      "windows_role": "Arrow",
+      "state": "正常选择",
+      "file": "normal_select.ani",
+      "action": "插兜歪嘴笑",
+      "frame_jiffies": [
+        51,
+        12,
+        9,
+        24
+      ]
+    },
+    {
+      "windows_role": "Help",
+      "state": "帮助选择",
+      "file": "help_select.ani",
+      "action": "挠头偷瞄",
+      "frame_jiffies": [
+        24,
+        12,
+        24,
+        12
+      ]
+    },
+    {
+      "windows_role": "AppStarting",
+      "state": "后台运行",
+      "file": "working_in_background.ani",
+      "action": "单脚踩轮",
+      "frame_jiffies": [
+        12,
+        12,
+        12,
+        12
+      ]
+    },
+    {
+      "windows_role": "Wait",
+      "state": "忙碌",
+      "file": "busy.ani",
+      "action": "风轮栽跟头",
+      "frame_jiffies": [
+        8,
+        7,
+        7,
+        10
+      ]
+    },
+    {
+      "windows_role": "Crosshair",
+      "state": "精确选择",
+      "file": "precision_select.ani",
+      "action": "眯眼套圈",
+      "frame_jiffies": [
+        24,
+        12,
+        24,
+        12
+      ]
+    },
+    {
+      "windows_role": "IBeam",
+      "state": "文本选择",
+      "file": "text_select.ani",
+      "action": "眯眼瞅卷轴",
+      "frame_jiffies": [
+        30,
+        12,
+        36,
+        18
+      ]
+    },
+    {
+      "windows_role": "NWPen",
+      "state": "手写",
+      "file": "handwriting.ani",
+      "action": "蹲地画圈",
+      "frame_jiffies": [
+        18,
+        12,
+        12,
+        18
+      ]
+    },
+    {
+      "windows_role": "No",
+      "state": "不可用",
+      "file": "unavailable.ani",
+      "action": "叉手扮鬼脸",
+      "frame_jiffies": [
+        24,
+        12,
+        24,
+        12
+      ]
+    },
+    {
+      "windows_role": "SizeNS",
+      "state": "垂直调整",
+      "file": "vertical_resize.ani",
+      "action": "踮脚举红绫",
+      "frame_jiffies": [
+        20,
+        12,
+        16,
+        12
+      ]
+    },
+    {
+      "windows_role": "SizeWE",
+      "state": "水平调整",
+      "file": "horizontal_resize.ani",
+      "action": "鼓腮扯红绫",
+      "frame_jiffies": [
+        20,
+        12,
+        16,
+        12
+      ]
+    },
+    {
+      "windows_role": "SizeNWSE",
+      "state": "西北–东南调整",
+      "file": "diagonal_resize_nwse.ani",
+      "action": "歪身劈枪",
+      "frame_jiffies": [
+        18,
+        12,
+        16,
+        14
+      ]
+    },
+    {
+      "windows_role": "SizeNESW",
+      "state": "东北–西南调整",
+      "file": "diagonal_resize_nesw.ani",
+      "action": "蹲身挑枪",
+      "frame_jiffies": [
+        18,
+        12,
+        16,
+        14
+      ]
+    },
+    {
+      "windows_role": "SizeAll",
+      "state": "移动",
+      "file": "move.ani",
+      "action": "踩轮开溜",
+      "frame_jiffies": [
+        10,
+        10,
+        10,
+        10
+      ]
+    },
+    {
+      "windows_role": "UpArrow",
+      "state": "候选选择",
+      "file": "alternate_select.ani",
+      "action": "莲台蹦高",
+      "frame_jiffies": [
+        24,
+        12,
+        18,
+        18
+      ]
+    },
+    {
+      "windows_role": "Hand",
+      "state": "链接选择",
+      "file": "link_select.ani",
+      "action": "勾手挑衅",
+      "frame_jiffies": [
+        24,
+        12,
+        20,
+        16
+      ]
+    },
+    {
+      "windows_role": "Pin",
+      "state": "位置选择",
+      "file": "location_select.ani",
+      "action": "金杖点地",
+      "frame_jiffies": [
+        22,
+        12,
+        18,
+        20
+      ]
+    },
+    {
+      "windows_role": "Person",
+      "state": "个人选择",
+      "file": "person_select.ani",
+      "action": "假正经作揖",
+      "frame_jiffies": [
+        24,
+        14,
+        28,
+        18
+      ]
+    }
+  ]
+}
